@@ -3,6 +3,7 @@
   buildNpmPackage,
   fetchFromGitHub,
   nix-update-script,
+  nodejs_22,
   python3,
 }:
 
@@ -11,6 +12,8 @@ buildNpmPackage (finalAttrs: {
   version = "1.1.2";
   __structuredAttrs = true;
   strictDeps = true;
+
+  nodejs = nodejs_22;
 
   src = fetchFromGitHub {
     owner = "adnodev";
