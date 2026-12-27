@@ -25,6 +25,7 @@ python3Packages.buildPythonApplication (finalAttrs: {
   pythonRelaxDeps = [
     "distro"
     "patch-ng"
+    "python-dateutil"
     "urllib3"
   ];
 
